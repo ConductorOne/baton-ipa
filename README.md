@@ -2,7 +2,7 @@
 
 `baton-ipa` is a connector for FreeIPA and Red Hat Identity Management, built using the [Baton SDK](https://github.com/conductorone/baton-sdk). It speaks LDAP to the IPA directory to sync users, groups, roles, hosts and host groups, and reads HBAC rules to derive host access.
 
-Check out [Baton](https://github.com/conductorone/baton) to learn more about the project in general.
+Check out [Baton](https://github.com/conductorone/baton-sdk) to learn more about the project in general.
 
 ## Credentials
 
@@ -16,7 +16,7 @@ _See [docs/connector.mdx](./docs/connector.mdx) for the source for the published
 
 The latest release is available from the [`baton-ipa` Github releases page](https://github.com/ConductorOne/baton-ipa/releases).
 
-Pre-built container images compatible with Docker and other container runtimes are [published to GHCR](https://github.com/ConductorOne/baton-ipa/pkgs/container/baton-ipa):
+Pre-built container images compatible with Docker and other container runtimes are available from the [official connector registry](https://dist.conductorone.com/ConductorOne/baton-ipa):
 ```
 docker pull public.ecr.aws/conductorone/baton-ipa:latest
 ```
